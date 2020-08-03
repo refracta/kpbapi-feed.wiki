@@ -57,8 +57,6 @@ heroku config:set KOREATECH_PW="PW"
 // PW 부분에 아우누리 포털 비밀번호를 입력합니다. 생략 가능합니다. (로그인 권한이 필요한 게시판을 제외하고 피드를 채웁니다.)
 heroku config:set LIGHT_MODE="true"
 // Heroku에서의 사용시 속도 등의 문제로 LIGHT_MODE를 권장합니다. (요금제를 사용하거나 다른 목적인 경우 생략할 수도 있습니다.)
-heroku config:set TZ="Asia/Seoul"
-// Timezone을 설정합니다.
 ```
 ![initialize2.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize2.png)
 ![initialize3.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize3.png)
