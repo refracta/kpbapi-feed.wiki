@@ -58,7 +58,7 @@ heroku config:set KOREATECH_PW="PW"
 heroku config:set USE_HEROKU="true"
 ```
 ![init2.png](https://private_raw.abstr.net/github/kpbapi-feed/init2.png)
-![init2.png](https://private_raw.abstr.net/github/kpbapi-feed/init3.png)
+![init3.png](https://private_raw.abstr.net/github/kpbapi-feed/init3.png)
 
 ```
 git push heroku master
