@@ -64,4 +64,6 @@ git push heroku master
 // Heroku에 업로드
 ```
 ![init3.png](https://private_raw.abstr.net/github/kpbapi-feed/init3.png)
-URL: https://HEROKU_APP_NAME.herokuapp.com
+```
+https://HEROKU_APP_NAME.herokuapp.com
+```
