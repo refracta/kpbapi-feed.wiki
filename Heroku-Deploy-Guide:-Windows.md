@@ -47,7 +47,7 @@ cd kpbapi-feed
 git commit -m "koreatech-feed"
 // 소스 파일 다운로드 및 Heroku Push 준비
 ```
-![init1.png](https://private_raw.abstr.net/github/kpbapi-feed/init1.png)
+![initialize1.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize1.png)
 ```
 heroku create HEROKU_APP_NAME
 // HEROKU_APP_NAME에 본인이 원하는 Heroku 앱 이름을 사용합니다.
@@ -57,14 +57,14 @@ heroku config:set KOREATECH_PW="PW"
 // PW 부분에 아우누리 포털 비밀번호를 입력합니다.
 heroku config:set USE_HEROKU="true"
 ```
-![init2.png](https://private_raw.abstr.net/github/kpbapi-feed/init2.png)
-![init3.png](https://private_raw.abstr.net/github/kpbapi-feed/init3.png)
+![initialize2.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize2.png)
+![initialize3.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize3.png)
 
 ```
 git push heroku master
 // Heroku에 업로드
 ```
-![init4.png](https://private_raw.abstr.net/github/kpbapi-feed/init4.png)
+![initialize4.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize4.png)
 ```
 https://HEROKU_APP_NAME.herokuapp.com
 ```
