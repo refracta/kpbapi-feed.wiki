@@ -55,16 +55,16 @@ heroku config:set KOREATECH_ID="ID"
 // ID 부분에 아우누리 포털 아이디를 입력합니다.
 heroku config:set KOREATECH_PW="PW"
 // PW 부분에 아우누리 포털 비밀번호를 입력합니다.
-heroku config:set HEROKU_MODE="true"
+heroku config:set USE_HEROKU="true"
 ```
 ![init2.png](https://private_raw.abstr.net/github/kpbapi-feed/init2.png)
-
+![init2.png](https://private_raw.abstr.net/github/kpbapi-feed/init3.png)
 
 ```
 git push heroku master
 // Heroku에 업로드
 ```
-![init3.png](https://private_raw.abstr.net/github/kpbapi-feed/init3.png)
+![init3.png](https://private_raw.abstr.net/github/kpbapi-feed/init4.png)
 ```
 https://HEROKU_APP_NAME.herokuapp.com
 ```
