@@ -64,7 +64,7 @@ heroku config:set USE_HEROKU="true"
 git push heroku master
 // Heroku에 업로드
 ```
-![init3.png](https://private_raw.abstr.net/github/kpbapi-feed/init4.png)
+![init4.png](https://private_raw.abstr.net/github/kpbapi-feed/init4.png)
 ```
 https://HEROKU_APP_NAME.herokuapp.com
 ```
