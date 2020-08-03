@@ -1,1 +1,1 @@
-Welcome to the kpbapi-feed wiki!
+https://github.com/refracta/kpbapi-feed
