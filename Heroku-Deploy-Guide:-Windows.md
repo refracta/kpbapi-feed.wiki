@@ -57,7 +57,7 @@ heroku config:set KOREATECH_PW="PW"
 // PW 부분에 아우누리 포털 비밀번호를 입력합니다.
 heroku config:set LIGHT_MODE="true"
 ```
-![initialize2.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize2-fix.png)
+![initialize2.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize2.png)
 ![initialize3.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize3.png)
 ```
 git push heroku master
