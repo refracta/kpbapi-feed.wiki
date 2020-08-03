@@ -51,10 +51,6 @@ git commit -m "koreatech-feed"
 ```
 heroku create HEROKU_APP_NAME
 // HEROKU_APP_NAME에 본인이 원하는 Heroku 앱 이름을 사용합니다.
-heroku config:set KOREATECH_ID="ID"
-// ID 부분에 아우누리 포털 아이디를 입력합니다.
-heroku config:set KOREATECH_PW="PW"
-// PW 부분에 아우누리 포털 비밀번호를 입력합니다.
 heroku config:set USE_HEROKU="true"
 ```
 ![initialize2-fix.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize2-fix.png)
