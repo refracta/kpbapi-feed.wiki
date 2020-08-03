@@ -21,4 +21,5 @@ Settings에 들어갑니다.
 https://RSS-URL?deleteContent=true의 형태로 RSS URL을 Feed URL에 입력합니다.
 ```
 ![ifttt4](https://private_raw.abstr.net/github/kpbapi-feed/ifttt4.png)
+
 ※ 예시 이미지에 있는 URL은 작동하는 URL이 아닙니다.
