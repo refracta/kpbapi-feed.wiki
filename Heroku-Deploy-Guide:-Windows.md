@@ -51,14 +51,10 @@ git commit -m "koreatech-feed"
 ```
 heroku create HEROKU_APP_NAME
 // HEROKU_APP_NAME에 본인이 원하는 Heroku 앱 이름을 사용합니다.
-heroku config:set KOREATECH_ID="ID"
-// ID 부분에 아우누리 포털 아이디를 입력합니다. 생략 가능합니다. (생략시 로그인 권한이 필요한 게시판을 제외하고 피드를 채웁니다.)
-heroku config:set KOREATECH_PW="PW"
-// PW 부분에 아우누리 포털 비밀번호를 입력합니다. 생략 가능합니다. (생략시 로그인 권한이 필요한 게시판을 제외하고 피드를 채웁니다.)
 heroku config:set LIGHT_MODE="true"
 // Heroku에서의 사용시 속도 등의 문제로 LIGHT_MODE를 권장합니다. (Heroku 요금제를 사용하거나 다른 목적인 경우 생략할 수도 있습니다.)
 ```
-![initialize2.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize2.png)
+![initialize2-1.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize2-1.png)
 ![initialize3.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize3.png)
 ```
 git push heroku master
