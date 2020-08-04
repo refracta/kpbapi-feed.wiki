@@ -18,7 +18,7 @@ choco install git heroku-cli -y
 // https://chocolatey.org/packages/heroku-cli
 // git, heroku-cli 설치
 ```
-![git_heroku](https://private_raw.abstr.net/github/kpbapi-feed/git_heroku.png)
+![git_heroku_install](https://private_raw.abstr.net/github/kpbapi-feed/git_heroku_install.png)
 
 
 ```
