@@ -60,4 +60,4 @@ https://RSS-URL?deleteContent=true의 형태로 RSS URL을 Feed URL에 입력합
 ```
 ![ifttt4](https://private_raw.abstr.net/github/kpbapi-feed/ifttt4.png)
 
-※ CommaFeed 캐싱을 사용하는 경우 해당 URL을 입력해야 합니다.
+※ CommaFeed 캐싱을 사용하는 경우 해당 URL(수정 없이)을 입력해야 합니다.
