@@ -1,10 +1,12 @@
 # [Commafeed](https://www.commafeed.com) 피드 캐싱 (Heroku 무료 사용자인 경우)
 
 무료로 Heroku를 사용하는 경우 [App Sleeping on Heroku](https://blog.heroku.com/app_sleeping_on_heroku) 때문에 배포한 앱이 사용자가 없으면 일정 시간 뒤에 종료되며 이후 최초 요청이 있을 때 큰 지연 시간과 함께 다시 켜지고를 반복하기 때문에 IFTTT측에서 피드를 가져올 때 Timeout이 발생하는 것으로 보입니다.
+
 ![ifttt_failed](https://private_raw.abstr.net/github/kpbapi-feed/ifttt_failed.png)
+
 이를 해결하기 위해서는 [Heroku에 신용 카드 정보 등록으로 계정 인증](https://devcenter.heroku.com/articles/free-dyno-hours#usage)을 해서 한달동안 앱을 가동시킬 수 있는 실행 시간을 받고 [UptimeRobot](https://uptimerobot.com)을 이용하여 일정 시간마다 앱에 요청을 가해 종료되지 않고 항상 대기 상태를 유지시키는 방법이 있으나 [Commafeed](https://www.commafeed.com)에 피드를 등록하고 Commafeed가 피드를 가져오게 한 뒤(Commafeed측은 Timeout이 발생하지 않는 것으로 보임) 이를 Feed URL 기능을 이용하여 Commafeed측이 제공하는 피드를 IFTTT에 적용하면 Commafeed가 마지막으로 가져온 피드를 즉답성 있게 응답해주기 때문에 원활한 사용이 가능합니다.
 
-## ※ 먼저 [Commafeed](https://www.commafeed.com)에 가입합니다.
+### ※ 먼저 [Commafeed](https://www.commafeed.com)에 가입합니다.
 ![commafeed1](https://private_raw.abstr.net/github/kpbapi-feed/commafeed1.png)
 
 ```
@@ -34,7 +36,7 @@ Feed URL을 복사합니다.
 
 
 # Pushbullet & IFTTT 적용
-## ※ 먼저 [Pushbullet](https://www.pushbullet.com)을 원하는 기기에 설치합니다.
+### ※ 먼저 [Pushbullet](https://www.pushbullet.com)을 원하는 기기에 설치합니다.
 
 [IFTTT - Join](https://ifttt.com/join)
 ```
