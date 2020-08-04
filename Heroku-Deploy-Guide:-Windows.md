@@ -55,7 +55,7 @@ heroku config:set LIGHT_MODE="true"
 // Heroku에서의 사용시 속도 등의 문제로 LIGHT_MODE를 권장합니다. (Heroku 요금제를 사용하거나 다른 목적인 경우 생략할 수도 있습니다.)
 ```
 ![initialize2-1.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize2-1.png)
-![initialize3.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize3.png)
+![initialize3.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize3-1.png)
 ```
 git push heroku master
 // Heroku에 업로드
