@@ -56,7 +56,7 @@ heroku config:set LIGHT_MODE="true"
 ```
 ![initialize2-1.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize2-1.png)
 ![initialize3.png](https://private_raw.abstr.net/github/kpbapi-feed/initialize3-1.png)
-### ※ [속도 이슈에서 자유로운 환경(유료 결제 / 인증 계정 + UptimeRobot)](https://github.com/refracta/kpbapi-feed/wiki/Apply-Pushbullet-&-IFTTT#commafeed-%ED%94%BC%EB%93%9C-%EC%BA%90%EC%8B%B1-heroku-%EB%AC%B4%EB%A3%8C-%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%B8-%EA%B2%BD%EC%9A%B0)의 경우 아래 명령을 통해 Heroku에서도 로그인 상태에서만 접근 가능한 게시판에의 정보를 가져올 수 있습니다.
+### ※ [Heroku 앱 재기동 지연 시간 이슈에서 자유로운 환경(유료 결제 / 인증 계정 + UptimeRobot)](https://github.com/refracta/kpbapi-feed/wiki/Apply-Pushbullet-&-IFTTT#commafeed-%ED%94%BC%EB%93%9C-%EC%BA%90%EC%8B%B1-heroku-%EB%AC%B4%EB%A3%8C-%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%B8-%EA%B2%BD%EC%9A%B0)의 경우 아래 명령을 통해 Heroku에서도 로그인 상태에서만 접근 가능한 게시판의 정보를 가져올 수 있습니다.
 ```
 heroku config:set KOREATECH_ID="ID"
 heroku config:set KOREATECH_PW="PW"
