@@ -4,7 +4,7 @@
 
 ![ifttt_failed](https://private_raw.abstr.net/github/kpbapi-feed/ifttt_failed.png)
 
-이를 해결하기 위해서는 [Heroku에 신용 카드 정보 등록으로 계정 인증](https://devcenter.heroku.com/articles/free-dyno-hours#usage)을 해서 한달동안 앱을 가동시킬 수 있는 실행 시간을 받고 [UptimeRobot](https://uptimerobot.com)을 이용하여 일정 시간마다 앱에 요청을 가해 종료되지 않고 항상 대기 상태를 유지시키는 방법이 있으나 [CommaFeed](https://www.commafeed.com)에 피드를 등록하고 CommaFeed가 피드를 가져오게 한 뒤(CommaFeed측은 비로그인 LIGHT_MODE 상태에서 Timeout이 발생하지 않는 것으로 보임) 이를 Feed URL 기능을 이용하여 CommaFeed측이 제공하는 피드를 IFTTT에 적용하면 CommaFeed가 마지막으로 가져온 피드를 즉답성 있게 응답해주기 때문에 원활한 사용이 가능합니다.
+이를 해결하기 위해서는 [Heroku에 신용 카드 정보 등록으로 계정 인증](https://devcenter.heroku.com/articles/free-dyno-hours#usage)을 해서 앱을 풀타임으로 가동시킬 수 있는 실행 시간을 받고 [UptimeRobot](https://uptimerobot.com)을 이용하여 일정 시간마다 앱에 요청을 가해 종료되지 않고 항상 대기 상태를 유지시키는 방법이 있으나 [CommaFeed](https://www.commafeed.com)에 피드를 등록하고 CommaFeed가 피드를 가져오게 한 뒤(CommaFeed측은 비로그인 LIGHT_MODE 상태에서 Timeout이 발생하지 않는 것으로 보임) 이를 Feed URL 기능을 이용하여 CommaFeed측이 제공하는 피드를 IFTTT에 적용하면 CommaFeed가 마지막으로 가져온 피드를 즉답성 있게 응답해주기 때문에 원활한 사용이 가능합니다.
 
 ### ※ 먼저 [CommaFeed](https://www.commafeed.com)에 가입합니다.
 ![commafeed1](https://private_raw.abstr.net/github/kpbapi-feed/commafeed1.png)
